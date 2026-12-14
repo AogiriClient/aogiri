@@ -1,4 +1,4 @@
 {
-  "signed_payload": "{\"approved_sha256\":[\"172b34addac128432dcce5ca57e0b1999ff09fae60cdd9a58ecfb5aefe88a395\"],\"issued_at\":\"2026-12-14T08:23:54Z\",\"max_offline_grace_seconds\":3600}",
-  "signature": "x1FZ9jzgKStPdAiZummjfB4I5fGiMxWxt7NA6q2LXitAdIzcXsyrcY823pyv91hirSsspIb4N7L1GeJJ72nTlg=="
+  "signed_payload": "{\"approved_sha256\":[\"a08a13930b21c0140b5ac82496aa1b3ba13dba8cbe9b5c29eeebacc1a865ced6\"],\"issued_at\":\"2026-12-14T13:46:30Z\",\"max_offline_grace_seconds\":3600}",
+  "signature": "40wPzq4CVgktCDZSUs4w+Kr88Zz2ePV8CrGU+BU6Sphag6gqDpDq5zrSgyYiLm28ZE4PBbGe8BsuzebTtlS3WQ=="
 }
